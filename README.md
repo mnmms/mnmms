@@ -27,15 +27,12 @@ Here are some ideas to get you started:
         <sub>
             컴퓨터공학 · 시각디자인 전공
         </sub>
-        <br/>
-        -
-        <br/>
-        아이디어를 실제로 사용할 수 있는 서비스로 만드는 것을 좋아합니다.
     </div>
 </div>
 <br/>
 <div align="center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🌱 Currently </h2>
+    <div style="font-weight: 700; font-size: 15px; text-align: center; color: #282d33;">아이디어를 실제로 사용할 수 있는 서비스로 만드는 것을 좋아합니다.</div>
     <div style="font-weight: 700; font-size: 15px; text-align: center; color: #282d33;">기존 개발 경험 기반으로 LLM/Vision 모델을 공부하며 새로운 가능성을 탐색하고 있습니다.</div>
     <!-- <div style="font-weight: 700; font-size: 15px; text-align: center; color: #282d33;">• 여러 서비스로 만들어보며 경험을 쌓고 있습니다.</div> -->
 </div>
