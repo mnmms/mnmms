@@ -98,9 +98,12 @@ Here are some ideas to get you started:
   <tr>
     <td align="center" valign="top">
       <img src="assets/fulfillment_flow.gif" width="100%"><br>
+      <sub>현장 처리 흐름 · 회수 → QR 스캔 → 6면 촬영 → 에이전트 판정 → 분기</sub><br><br>
       <img src="assets/fulfillment.png" width="100%"><br>
-      반품 상품 사진을 VLM으로 분석해<br>등급·차감액 산출부터 처리 분기까지 자동화<br><br>
-      <code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>vLLM</code> <code>Qwen2.5-VL</code> <code>LLM API</code> <code>OpenCV</code> <code>SQLModel</code> <code>SQLite</code> <code>React</code> <code>Docker</code> <code>ComfyUI</code>
+      <sub>관제 대시보드 · 현장 스캐너(모바일)</sub><br><br>
+      반품 상품 사진을 VLM으로 분석해<br>등급·차감액 산출부터 처리 분기까지 자동화<br>
+      <b>현장 스캐너 촬영부터 판정 결과까지 SSE로 관제 화면에 실시간 반영</b><br><br>
+      <code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>vLLM</code> <code>Qwen2.5-VL</code> <code>LLM API</code> <code>OpenCV</code> <code>SSE</code> <code>SQLModel</code> <code>SQLite</code> <code>React</code> <code>Docker</code> <code>ComfyUI</code>
     </td>
   </tr>
   <tr>
