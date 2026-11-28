@@ -96,15 +96,20 @@ Here are some ideas to get you started:
 
 <table>
   <tr>
-    <th width="72%">[풀필먼트 - WMS] 반품 검수 자동화 AI Agent</th>
-    <th width="28%">[풀필먼트 - TMS] 경로 최적화 AI Agent - 예정</th>
+    <th>[풀필먼트][WMS] 반품 검수 자동화 AI Agent</th>
   </tr>
   <tr>
     <td align="center" valign="top">
+      <img src="assets/fulfillment_flow.gif" width="100%"><br>
       <img src="assets/fulfillment.png" width="100%"><br>
       반품 상품 사진을 VLM으로 분석해<br>등급·차감액 산출부터 처리 분기까지 자동화<br><br>
       <code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>vLLM</code> <code>Qwen2.5-VL</code> <code>LLM API</code> <code>OpenCV</code> <code>SQLModel</code> <code>SQLite</code> <code>React</code> <code>Docker</code> <code>ComfyUI</code>
     </td>
+  </tr>
+  <tr>
+    <th>[풀필먼트][TMS] 경로 최적화 AI Agent - 예정</th>
+  </tr>
+  <tr>
     <td align="center" valign="top">
       배송 경로 최적화 시스템<br><br>
       <sub>🚧 Currently building · Coming Soon!</sub>
